@@ -6,14 +6,14 @@
   "bugs": "https://github.com/FULLHAUS-GmbH/stylelint-config/issues",
   "dependencies": {
     "@stylistic/stylelint-plugin": "^6.0.1",
-    "stylelint-config-recommended-scss": "^17.0.1",
-    "stylelint-order": "^8.1.3",
-    "stylelint-plugin-logical-css": "^2.1.0"
+    "stylelint-config-recommended-scss": "^18.0.0",
+    "stylelint-order": "^9.0.0",
+    "stylelint-plugin-logical-css": "^2.1.1"
   },
   "devDependencies": {
     "@fullhaus/eslint-config": "^0.4.0",
     "eslint": "^9.39.5",
-    "stylelint": "^18.0.0"
+    "stylelint": "^18.1.0"
   },
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
@@ -40,7 +40,7 @@
   ],
   "license": "MIT",
   "main": "index.js",
-  "packageManager": "pnpm@12.18.0",
+  "packageManager": "pnpm@12.25.1",
   "peerDependencies": {
     "stylelint": "^18.0.0"
   },
